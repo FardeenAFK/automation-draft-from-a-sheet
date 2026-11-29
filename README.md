@@ -12,7 +12,7 @@ Every row marked ready becomes a structured first draft, and a finished post bec
 
 **What changes.** Every topic starts from the same solid outline with a pre-publish checklist, and the social posts are pulled from the finished text. A person still writes and approves every post.
 
-The firm in the original story reported 5 to 6 hours saved per post and nearly three times the output. That figure is theirs, from their published case study, not a promise about your business.
+The firm in the original story reported 5 to 6 hours saved per post and nearly three times the output. That figure is theirs, from what they have published, not a promise about your business.
 
 ![Three jobs done by hand become outputs made automatically](docs/how-it-works.svg)
 
@@ -57,6 +57,8 @@ The draft is an outline, not finished copy: a person still writes and approves e
 This is my own demo build of the kind of automation described in a published case study: Basilica (built by a consultant with Make). [Read their story](https://www.make.com/success-stories/make-helped-basilica-nearly-triple-blog-output).
 
 I did not build their system and have not worked with them. The sample data here is made up.
+
+More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
 More automations: [afk-automations](https://github.com/FardeenAFK/afk-automations)
 
